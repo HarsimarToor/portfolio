@@ -10,14 +10,17 @@ export default function Nav() {
   const [active, setActive] = useState('');
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 24);
+      if (window.scrollY < window.innerHeight * 0.6) setActive('');
+    };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
 
     // Light up the link of the section on screen.
     const ids = nav.map((n) => n.href.split('#')[1]).filter(Boolean);
     const io = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && setActive(e.target.id)),
+      (entries) => entries.forEach((e) => e.isIntersecting && window.scrollY > window.innerHeight * 0.6 && setActive(e.target.id)),
       { rootMargin: '-45% 0px -50% 0px' },
     );
     ids.forEach((id) => {
