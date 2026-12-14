@@ -1,6 +1,6 @@
 # Simar — Portfolio
 
-Personal portfolio of **Harsimar Singh Toor**, frontend developer. Built with Next.js (App Router) and TypeScript. No UI libraries: the effects are written by hand.
+Personal portfolio of **Harsimar Singh Toor**, full-stack developer. Built with Next.js (App Router) and TypeScript. No UI libraries: the effects are written by hand.
 
 ## Run it locally
 

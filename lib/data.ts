@@ -3,7 +3,7 @@
 export const site = {
   name: 'Harsimar Singh Toor',
   short: 'Simar',
-  role: 'Frontend Developer',
+  role: 'Full-Stack Developer',
   email: 'itsharsimartoor@gmail.com',
   location: 'Davao City, Philippines',
   github: 'https://github.com/HarsimarToor',
@@ -11,12 +11,12 @@ export const site = {
   modeling: 'https://harsimar.vercel.app',
   resume: '/resume.pdf',
   status: 'Open to OJT · Summer 2027',
-  tagline: 'I turn designs into fast, friendly web apps with Next.js and React.',
+  tagline: 'I build web apps end to end, from the screens people touch to the database behind them.',
   description:
-    'Harsimar Singh Toor (Simar), frontend developer and Computer Science student at Ateneo de Davao University. Next.js, React and TypeScript.',
+    'Harsimar Singh Toor (Simar), full-stack developer and Computer Science student at Ateneo de Davao University. Next.js, React, TypeScript, PostgreSQL and Supabase.',
 };
 
-export const roles = ['Frontend developer.', 'Problem solver.', 'Hustler.', 'Travel enthusiast.'];
+export const roles = ['Full-stack developer.', 'Problem solver.', 'Hustler.', 'Travel enthusiast.'];
 
 export const nav = [
   { label: 'About', href: '/#story' },
@@ -43,7 +43,7 @@ export const about = {
   title: 'Based in Davao.',
   accent: 'Building for anywhere.',
   paragraphs: [
-    "I'm Harsimar, though everyone calls me Simar. I'm a Computer Science student at Ateneo de Davao University, and I spend most of my time turning ideas into interfaces people actually enjoy using.",
+    "I'm Harsimar, though everyone calls me Simar. I'm a Computer Science student at Ateneo de Davao University, and I build web apps end to end: the interface people enjoy using, and the database, logins and emails that make it work. Two of them run my own fitness-coaching business.",
     'I care about the details people feel but rarely notice: an error that tells you exactly what went wrong, a button right where your thumb expects it, a page that loads before you blink. Modeling sharpened that eye. When presentation is part of the job, you learn that every detail counts.',
     "Away from the screen, I'm at the gym, planning the next trip, or switching between five languages in one conversation.",
   ],
@@ -68,6 +68,24 @@ export type Project = {
 export const projects: Project[] = [
   {
     n: '01',
+    name: 'Track It',
+    line: 'Members-only fitness tracker for my coaching clients: food, AI label scan, workouts and progress, built solo',
+    tags: 'Next.js · Drizzle · Gemini · 2026',
+    action: 'Live site ↗',
+    href: 'https://track-it-simar.netlify.app',
+    external: true,
+  },
+  {
+    n: '02',
+    name: 'Fit with Simar',
+    line: 'Coaching site where clients book sessions with automatic Google Meet links and email confirmations, built solo',
+    tags: 'Next.js · Supabase · Better Auth · 2026',
+    action: 'Live site ↗',
+    href: 'https://fit-with-simar.vercel.app',
+    external: true,
+  },
+  {
+    n: '03',
     name: 'Aral',
     line: 'AI study planner, built solo · 1st Runner-Up, Best Start-Up',
     tags: 'Next.js · Gemini · 2026',
@@ -76,7 +94,7 @@ export const projects: Project[] = [
     external: true,
   },
   {
-    n: '02',
+    n: '04',
     name: 'BoltSync',
     line: 'Took a hardware store off pen and paper: POS, inventory & suppliers · frontend + testing, team of 7',
     tags: 'Next.js · NestJS · Playwright · 2026',
@@ -84,7 +102,7 @@ export const projects: Project[] = [
     href: '/projects/boltsync',
   },
   {
-    n: '03',
+    n: '05',
     name: 'Compatibility Matcher',
     line: 'Matchmaking with linear algebra written from scratch',
     tags: 'Python · 2026',
@@ -93,7 +111,7 @@ export const projects: Project[] = [
     external: true,
   },
   {
-    n: '04',
+    n: '06',
     name: 'Modeling Portfolio',
     line: 'Fast, image-heavy site for my modeling work',
     tags: 'Next.js · Vercel',
@@ -108,6 +126,12 @@ export const experience = [
     meta: 'Education · 2024 – present',
     title: 'BS Computer Science',
     text: 'Ateneo de Davao University · third-year student, Davao City · graduating 2028',
+  },
+  {
+    meta: 'Business · 2026 – present',
+    title: 'Fitness Coach & Developer',
+    text: 'Coach clients 1-on-1 through Fit with Simar, on a booking site and tracker app I built and run myself.',
+    link: { label: 'fit-with-simar.vercel.app →', href: 'https://fit-with-simar.vercel.app' },
   },
   {
     meta: 'Freelance',
@@ -150,9 +174,9 @@ export const wins = [
 
 export const skills = [
   { label: 'Frontend', items: ['Next.js', 'React', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'shadcn/ui', 'HTML', 'CSS'] },
-  { label: 'Backend', items: ['NestJS', 'Node.js', 'PostgreSQL', 'Prisma', 'Supabase', 'REST APIs', 'Gemini API'] },
+  { label: 'Backend', items: ['NestJS', 'Node.js', 'PostgreSQL', 'Supabase', 'Drizzle', 'Prisma', 'Better Auth', 'REST APIs', 'Resend', 'Gemini API'] },
   { label: 'Testing', items: ['Playwright', 'Manual QA', 'Unit testing'] },
-  { label: 'Tools', items: ['Git', 'GitHub', 'Docker', 'Vercel', 'Swagger'] },
+  { label: 'Tools', items: ['Git', 'GitHub', 'pnpm', 'Docker', 'Vercel', 'Netlify', 'Swagger'] },
   { label: 'Languages', items: ['Java', 'C++', 'Python'] },
 ];
 

@@ -65,7 +65,7 @@ export default function Loader() {
           </span>
           <span className="loader__el loader__el--photo" style={{ left: '39.5%', bottom: 0, width: '21%', height: '50%', borderRadius: '999px 999px 0 0', borderBottom: 0 }} />
           <span className="loader__el loader__el--accent serif" style={{ left: '3%', bottom: '6%', width: '22%', height: '6%', fontSize: '2.8cqw', fontStyle: 'italic', lineHeight: 1.15 }}>
-            Frontend developer.
+            Full-stack developer.
           </span>
           <span className="loader__el loader__el--btn" style={{ right: '12.5%', bottom: '6%', width: '10.5%', height: '6.5%', borderRadius: 999, fontSize: '1.15cqw', lineHeight: 3.1, textAlign: 'center', fontWeight: 600 }}>
             See my work
